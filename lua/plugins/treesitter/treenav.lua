@@ -9,7 +9,8 @@ return {
     highlight = true,         -- Whether to briefly highlight the node after jumping to it
     highlight_duration = 150, -- How long should above highlight last (in ms)
   },
-  config = function()
+  config = function(_, opts)
+    require('treewalker').setup(opts)
     map({ 'n', 'v' }, '<up>', '<cmd>Treewalker Up<cr>', 'Treewalker Up')
     map({ 'n', 'v' }, '<down>', '<cmd>Treewalker Down<cr>', 'Treewalker Down')
     map({ 'n', 'v' }, '<right>', '<cmd>Treewalker Right<cr>', 'Treewalker Right')

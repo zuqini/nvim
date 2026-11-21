@@ -7,7 +7,6 @@ return {
     vim.treesitter.language.register('bash', { 'zsh' })
 
     vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
-    vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
 
     vim.api.nvim_create_autocmd('FileType', {
       callback = function(args)
@@ -18,6 +17,7 @@ return {
             treesitter.install(lang):wait()
           end
           vim.treesitter.start(args.buf)
+          vim.bo[args.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
         end
       end,
       desc = "Enable nvim-treesitter and install parser if not installed"
