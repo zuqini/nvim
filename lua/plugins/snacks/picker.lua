@@ -27,14 +27,11 @@ local exclude = {
   -- '"*.wav"',
 };
 
-local solid_wo = vim.g.snacks_picker_always_solid and { winblend = 0 } or nil
-
 -- copied from documentation + adjustments
 local layout_main = {
   reverse = true,
   layout = {
     backdrop = true,
-    wo = solid_wo,
     width = 0.85,
     height = 0.95,
     box = "vertical",
@@ -53,7 +50,6 @@ local layout_ivy_lines = {
   layout = {
     box = "vertical",
     backdrop = true,
-    wo = solid_wo,
     row = -1,
     width = 0,
     height = 0.4,
@@ -75,7 +71,6 @@ local layout_vscode = {
   reverse = false,
   layout = {
     backdrop = true,
-    wo = solid_wo,
     box = "vertical",
     width = 0.4,
     min_width = 80,
@@ -115,10 +110,7 @@ M.opts = {
         [";"] = "focus_list",
         ["/"] = "focus_preview",
       },
-      wo = solid_wo,
     },
-    list = { wo = solid_wo },
-    preview = { wo = solid_wo },
   },
   layout = layout_main,
 }

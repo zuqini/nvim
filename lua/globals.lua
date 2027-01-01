@@ -16,13 +16,10 @@ if requested and not CMP_ENGINES[requested] then
     vim.notify(msg, vim.log.levels.WARN)
   end)
 end
-vim.g.ui_engine = 'ui2'      -- ui2 | noice
+vim.g.ui_engine = 'ui2' -- ui2 | noice
 vim.g.hybrid_nu = true
 vim.g.transparent_background = false
 vim.g.transparent_float_if_transparent = false
--- Snacks only forces winblend=0 on its floats when Normal has no bg. With an opaque
--- background the picker inherits the global winblend, and blank cells show the text behind.
-vim.g.snacks_picker_always_solid = true
 vim.g.virtual_line_current_line = true
 
 _G.clear_floats_and_highlights = function()
