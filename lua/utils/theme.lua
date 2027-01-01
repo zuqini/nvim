@@ -65,9 +65,9 @@ function M.select_theme_by_time()
   elseif hour >= 17 and hour < 21 then
     index = 9
   elseif hour >= 21 or hour < 1 then
-    index = 4
+    index = 1
   elseif hour >= 1 and hour < 5 then
-    index = 4
+    index = 1
   elseif hour >= 5 and hour < 9 then
     index = 9
   end
