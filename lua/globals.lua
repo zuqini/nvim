@@ -18,7 +18,7 @@ if requested and not CMP_ENGINES[requested] then
 end
 vim.g.ui_engine = 'ui2'      -- ui2 | noice
 vim.g.hybrid_nu = true
-vim.g.transparent_background = true
+vim.g.transparent_background = false
 vim.g.transparent_float_if_transparent = false
 vim.g.virtual_line_current_line = true
 
